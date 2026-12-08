@@ -1,0 +1,6 @@
+streamlit>=1.40
+scikit-learn==1.6.1
+joblib
+numpy<2.3
+pandas
+Sastrawi
